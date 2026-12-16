@@ -1,0 +1,10 @@
+admin
+root
+msfadmin
+user
+ftp
+guest
+test
+support
+administrator
+operator
